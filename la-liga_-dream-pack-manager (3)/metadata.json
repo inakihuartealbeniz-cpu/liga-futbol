@@ -1,0 +1,8 @@
+{
+  "name": "La Liga: Dream Pack Manager",
+  "display": "standalone",
+  "start_url": "/",
+  "theme_color": "#000000",
+  "description": "Un juego de gestión de fútbol de La Liga donde abres sobres, formas tu alineación ideal y compites por puntos basados en el rendimiento real simulado por IA.",
+  "requestFramePermissions": []
+}
